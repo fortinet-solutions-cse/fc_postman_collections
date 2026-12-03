@@ -28,7 +28,7 @@ The `FortiCloud for Unifed SASE.postman_collection.json` file contains the compl
 * **Step 04**: FortiCare Account Creation
 * **Step 05**: FortiFlex Login
 * **Step 06**: FortiSASE License/Entitlement Creation
-* **Step 07** *(optional, Python script only)*: IAM profile and user creation. It is ported from the Postman collection "test permission" and is not part of the collection above.
+* **Step 07** *(optional)*: IAM profile and user creation. 
 
 ---
 
